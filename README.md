@@ -67,7 +67,7 @@ AI_Grammar_Corrector/
 
 ## Dashboard Screenshot
 
-![Dashboard UI](images/dashboard.jpg)
+![Dashboard UI](dashboard.jpg)
 
 ##  How It Works
 
