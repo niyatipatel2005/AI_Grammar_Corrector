@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtualenv
+venv/
+ENV/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints
+
+# Hugging Face / transformers cache
+.cache/
+transformers_cache/
+hf_home/
+models--*
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
